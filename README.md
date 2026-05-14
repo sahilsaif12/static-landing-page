@@ -1,3 +1,5 @@
+Live - <a href='https://sahilsaif12.github.io/static-landing-page'>Click to see the live hosted result</a>
+
 <img width="1920" height="1093" alt="image" src="https://github.com/user-attachments/assets/907ed9e1-740c-4440-8db6-dedff692d36a" />
 <img width="1920" height="1093" alt="image" src="https://github.com/user-attachments/assets/36a6476b-3e55-45de-80bb-808c0924e6d6" />
 <img width="1920" height="1093" alt="image" src="https://github.com/user-attachments/assets/9351ba94-07a8-4cdc-a6a1-a0fc2677bae7" />
